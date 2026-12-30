@@ -7,7 +7,7 @@ import './styles.css';
 const money = (value) => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(value);
 const photo = (id, width = 750) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
 const localToday = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
-const isStaticDemo = location.hostname.endsWith('github.io');
+const isStaticDemo = !['localhost', '127.0.0.1'].includes(location.hostname);
 const readLocalArray = (key) => { try { const value = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } };
 
 function App() {
