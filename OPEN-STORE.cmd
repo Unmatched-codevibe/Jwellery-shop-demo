@@ -1,4 +1,7 @@
 @echo off
 cd /d "%~dp0"
-node start-store.js --open
+if not exist node_modules call npm install
+if errorlevel 1 goto end
+call npm run local
+:end
 pause

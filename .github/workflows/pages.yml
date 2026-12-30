@@ -1,0 +1,19 @@
+name: Publish site
+on:
+  push: { branches: [main] }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci && npm run build && touch dist/.nojekyll
+      - run: |
+          cd dist
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name=github-actions -c user.email=actions@github.com commit -qm "Publish site"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gh-pages

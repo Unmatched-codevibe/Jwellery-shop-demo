@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# customer names, phone numbers and emails
+data/

@@ -1,4 +1,12 @@
-# Mahalakshmi Jewellers & Co.
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=4d1015&text=Mahalakshmi%20Jewellers&fontColor=ffffff&fontSize=38" alt="Mahalakshmi Jewellers" width="100%"></p>
+
+# Mahalakshmi Jewellers
+
+<p align="center"><a href="https://unmatched-codevibe.github.io/Jwellery-shop-demo/"><img src="https://img.shields.io/badge/OPEN_LIVE_STORE-2ea44f?style=for-the-badge" alt="OPEN LIVE STORE"></a></p>
+
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+
+[![Preview](docs/preview.jpg)](https://unmatched-codevibe.github.io/Jwellery-shop-demo/)
 
 A responsive jewellery storefront built with React, Vite, and Node.js/Express.
 
@@ -23,3 +31,7 @@ On Windows, you can also double-click `OPEN-STORE.cmd` after installing dependen
 - `start-store.js`: chooses an available local port and can open the browser
 
 Appointment requests and newsletter sign-ups are saved to local `data/*.ndjson` files. Newsletter delivery and payments need external service connections. Product names and INR prices are sample catalog content. Product photography and web fonts load from the internet.
+
+---
+
+<p align="center">More projects: <a href="https://github.com/Unmatched-codevibe?tab=repositories">@Unmatched-codevibe</a></p>

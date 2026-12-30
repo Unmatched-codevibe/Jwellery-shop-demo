@@ -44,8 +44,10 @@ try {
   await waitForServer(port, server);
   const url = `http://127.0.0.1:${port}`;
   console.log(`Mahalakshmi Jewellers is running at ${url}`);
-  if (process.platform === 'win32' && process.argv.includes('--open')) {
-    const browser = spawn('cmd.exe', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' });
+  if (process.argv.includes('--open')) {
+    const [command, args] = process.platform === 'win32' ? ['cmd.exe', ['/c', 'start', '', url]] : [process.platform === 'darwin' ? 'open' : 'xdg-open', [url]];
+    const browser = spawn(command, args, { detached: true, stdio: 'ignore' });
+    browser.on('error', () => {});
     browser.unref();
   }
 } catch (error) {
