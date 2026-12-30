@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="22" y1="12" x2="98" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3D894"/>
+      <stop offset=".48" stop-color="#C7984B"/>
+      <stop offset="1" stop-color="#8D5D25"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#gold)" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+    <!-- halo and crown -->
+    <path d="M60 6a34 34 0 1 0 0 68 34 34 0 0 0 0-68Z" opacity=".8"/>
+    <path d="M60 12a28 28 0 1 0 0 56 28 28 0 0 0 0-56Z" opacity=".35"/>
+    <path d="m50 34 3-15 7 8 7-8 3 15-5 5H55l-5-5Z" fill="#9B6B2E"/>
+    <path d="M54 41c0-5 2.7-8 6-8s6 3 6 8v8H54v-8Z" fill="#D8B66E"/>
+    <path d="M57 43h.1M63 43h.1M57 48c2 1.5 4 1.5 6 0" stroke-width="1.5"/>
+    <path d="M47 53c3-3 7-4 13-4s10 1 13 4l-3 17H50l-3-17Z" fill="#A57434"/>
+    <!-- upper arms and lotus buds -->
+    <path d="M49 56 36 44c-3-3-7 1-4 4l14 17M71 56l13-12c3-3 7 1 4 4L74 63"/>
+    <path d="M31 43c-5-4-5-9 0-12 0 4 3 5 6 6M89 43c5-4 5-9 0-12 0 4-3 5-6 6"/>
+    <path d="M58 67 52 83M62 67l6 16"/>
+    <!-- lower blessing hands -->
+    <path d="M49 58 35 68c-5 4-2 9 3 7l17-8M71 58l14 10c5 4 2 9-3 7l-17-8"/>
+    <path d="M36 68v-6M84 68v-6"/>
+    <!-- crossed seated legs -->
+    <path d="M51 75c-7 1-17 8-18 14 6 7 16 9 27 8 11 1 21-1 27-8-1-6-11-13-18-14" fill="#B98740"/>
+    <path d="M37 88c8-7 18-9 23-9s15 2 23 9M42 94c5-4 12-6 18-6s13 2 18 6" opacity=".85"/>
+    <!-- lotus seat -->
+    <path d="M60 99c-4-12-12-15-17-14 0 8 5 13 17 16-7-12-18-13-23-9 3 9 11 13 23 12-11-7-23-5-27 1 5 8 15 10 27 5-13-3-23 2-25 8 7 6 17 6 25-1 8 7 18 7 25 1-2-10-12-11-25-8 12 5 22 3 27-5-4-6-16-8-27-1 12 1 20-3 23-12-5-4-16-3-23 9 12-3 17-8 17-16-5-1-13 2-17 14Z" fill="#916329"/>
+    <!-- small falling coins -->
+    <path d="M24 78a3 3 0 1 0 0 .1M96 78a3 3 0 1 0 0 .1M28 91a2 2 0 1 0 0 .1M92 91a2 2 0 1 0 0 .1" fill="#D9B76E" stroke-width="1.5"/>
+    <path d="M60 108v8M52 116h16M60 112a4 4 0 1 0 0 .1" opacity=".72"/>
+  </g>
+</svg>
