@@ -2,11 +2,11 @@
 
 # Mahalakshmi Jewellers
 
-<p align="center"><a href="https://unmatched-codevibe.github.io/Jwellery-shop-demo/"><img src="https://img.shields.io/badge/OPEN_LIVE_STORE-2ea44f?style=for-the-badge" alt="OPEN LIVE STORE"></a></p>
+<p align="center"><a href="https://raw.githack.com/Unmatched-codevibe/Jwellery-shop-demo/gh-pages/index.html"><img src="https://img.shields.io/badge/OPEN_LIVE_STORE-2ea44f?style=for-the-badge" alt="OPEN LIVE STORE"></a></p>
 
 ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
 
-[![Preview](docs/preview.jpg)](https://unmatched-codevibe.github.io/Jwellery-shop-demo/)
+[![Preview](docs/preview.jpg)](https://raw.githack.com/Unmatched-codevibe/Jwellery-shop-demo/gh-pages/index.html)
 
 A responsive jewellery storefront built with React, Vite, and Node.js/Express.
 
